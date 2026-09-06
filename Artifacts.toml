@@ -1,170 +1,170 @@
 [[CURL]]
 arch = "aarch64"
-git-tree-sha1 = "699880cffe6c9b84d2b3f90256913e2a7165b0a2"
+git-tree-sha1 = "1677e7e8228b02b7c0d11ad54ce7e5ed89e84580"
 os = "macos"
 
     [[CURL.download]]
-    sha256 = "75aec207a631277f3579e1534c0a79b473f9eb5b109581d999039d4369955587"
-    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.21.0+0/CURL.v8.21.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "3ed2f045cd55875713602697ec9f12899a255aeecbd2cbfc80b8e226bed8479b"
+    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.22.0+0/CURL.v8.22.0.aarch64-apple-darwin.tar.gz"
 [[CURL]]
 arch = "aarch64"
-git-tree-sha1 = "cd2f98c9e47a68931f38dbfafd533e823cb44702"
+git-tree-sha1 = "c7015bef7a05ffe626a79a95ff40d4898907d79b"
 libc = "glibc"
 os = "linux"
 
     [[CURL.download]]
-    sha256 = "c6eb97d42fc10aa8f99b9d86d9092a0ccb7d6a488ee5358ecfe6f8c9ec129aac"
-    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.21.0+0/CURL.v8.21.0.aarch64-linux-gnu.tar.gz"
+    sha256 = "c40d7d433b08a2e78ccbd402ecbc568566c9ca2678b5ff2e7322314da424a08b"
+    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.22.0+0/CURL.v8.22.0.aarch64-linux-gnu.tar.gz"
 [[CURL]]
 arch = "aarch64"
-git-tree-sha1 = "f95d7a3e7230b681e5311572f2f0cae2b7d55cca"
+git-tree-sha1 = "ce88f0a6fd8d4d103a880443216b86772e454a63"
 libc = "musl"
 os = "linux"
 
     [[CURL.download]]
-    sha256 = "bac6d3b67d6674171d76cb70631ecddcecb4a2867485fad1c0083b2a7fa16f98"
-    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.21.0+0/CURL.v8.21.0.aarch64-linux-musl.tar.gz"
+    sha256 = "cf440d942774f2a38447f24062524ec8efad1c0a8b939f09fb0f844c3d74c41b"
+    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.22.0+0/CURL.v8.22.0.aarch64-linux-musl.tar.gz"
 [[CURL]]
 arch = "aarch64"
-git-tree-sha1 = "909339eee0c6122e1b96137ea87f946adfa4cc8a"
+git-tree-sha1 = "2f7c1281c0a8d303e5914c9fbd85e604067d4f48"
 os = "freebsd"
 
     [[CURL.download]]
-    sha256 = "76794270b7caa5a461ceb04b1ab661d9c9ed785e96079ea995fd2360bb9bc5cf"
-    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.21.0+0/CURL.v8.21.0.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "9e0b5b7273191ea73556c0f43f189a7dfb4f9ca2dd8ffa57668935cc48c46b62"
+    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.22.0+0/CURL.v8.22.0.aarch64-unknown-freebsd.tar.gz"
 [[CURL]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "19285b6c0c8139efd6f3f4c8c9a06611324c9b38"
+git-tree-sha1 = "3617b6f670d67c210d7a1ad66a031ab8e24308ce"
 libc = "glibc"
 os = "linux"
 
     [[CURL.download]]
-    sha256 = "9e48a01b4fce4f8f01f9b1b403a0011e34c17da9ab33cda9967214a6719d15b2"
-    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.21.0+0/CURL.v8.21.0.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "e2fd7cae5e8818ad152886739f4e7b99a4ee2885d843e3b4dd7af77d994caabc"
+    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.22.0+0/CURL.v8.22.0.armv6l-linux-gnueabihf.tar.gz"
 [[CURL]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "665c46c3e88a473e4cb2351bc31f99cb901a70f6"
+git-tree-sha1 = "c07b91c4c9c743e7336c13e7647b77e08cdc4c34"
 libc = "musl"
 os = "linux"
 
     [[CURL.download]]
-    sha256 = "5b09a63011c7dc5f67ef3e9c9a5ceea00a2516d3d5abad8090a8ca380979b234"
-    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.21.0+0/CURL.v8.21.0.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "421e7c62fd534d63c84226b36436558a3b48f44cb96a4f9ab882fbacc56a3e26"
+    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.22.0+0/CURL.v8.22.0.armv6l-linux-musleabihf.tar.gz"
 [[CURL]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "be6741d7ace33dda546e70787cb2238ed01fd519"
+git-tree-sha1 = "14bf669aa25d0af62a627b30c7dec6d7baaf4668"
 libc = "glibc"
 os = "linux"
 
     [[CURL.download]]
-    sha256 = "3893736ae1f49ffd06af1532140714cd790b156edd2c6c5509324074d6450d14"
-    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.21.0+0/CURL.v8.21.0.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "d388398abb06a05a94e50be63e83fb97ca69cc521ff5790652d877d4460fd275"
+    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.22.0+0/CURL.v8.22.0.armv7l-linux-gnueabihf.tar.gz"
 [[CURL]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "d660f85a9b782aded5c07cdb488f33d3598b222a"
+git-tree-sha1 = "cbd7f3bb98d76df9e7b5a2e16a6ebfb9c248f09e"
 libc = "musl"
 os = "linux"
 
     [[CURL.download]]
-    sha256 = "a3ef194e2cba204f8121685a99061c7e1511ade86810ca8a8cef26f58e37210b"
-    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.21.0+0/CURL.v8.21.0.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "dcad0a7bd269c0f8c09e17c6caf162dbd1ba5dcafcf0e209b38cd2b1a7ab6a47"
+    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.22.0+0/CURL.v8.22.0.armv7l-linux-musleabihf.tar.gz"
 [[CURL]]
 arch = "i686"
-git-tree-sha1 = "8a66dd69cf44eba83e619e4bf95f5f5ad9484d16"
+git-tree-sha1 = "a499642230071b0f50564535c5d5248e282124ee"
 libc = "glibc"
 os = "linux"
 
     [[CURL.download]]
-    sha256 = "901448392d2f7626b19ec0d39ea58d48edb509c1c411a6296fec8a02b4ac142b"
-    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.21.0+0/CURL.v8.21.0.i686-linux-gnu.tar.gz"
+    sha256 = "d8249e20beaf1086342ae949b2e122b7b366db90c04b93d9c66bc2be3dd2feaf"
+    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.22.0+0/CURL.v8.22.0.i686-linux-gnu.tar.gz"
 [[CURL]]
 arch = "i686"
-git-tree-sha1 = "c0aa546b3ccba0e2718d80e4d84693319c70670b"
+git-tree-sha1 = "8948f7c7f6c62abf1f9980838d8f34bbdcf9c422"
 libc = "musl"
 os = "linux"
 
     [[CURL.download]]
-    sha256 = "7760de230fc655f5c2f8b88f9f6f505a7de76b8eec738dba567214dc783d644b"
-    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.21.0+0/CURL.v8.21.0.i686-linux-musl.tar.gz"
+    sha256 = "3c02577e43e372807ae9b3c22e15e9ead919046b3777e7c75341981b7bc9b738"
+    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.22.0+0/CURL.v8.22.0.i686-linux-musl.tar.gz"
 [[CURL]]
 arch = "i686"
-git-tree-sha1 = "02b6fc3ef5e1b0dc763063192b9e6f7a35cf6073"
+git-tree-sha1 = "a55c61f08295faab932195c1325810bc563092ad"
 os = "windows"
 
     [[CURL.download]]
-    sha256 = "4513c48e90538caf6e38674e430fb33179c6e7dca512f6a5ada70e5586d528b6"
-    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.21.0+0/CURL.v8.21.0.i686-w64-mingw32.tar.gz"
+    sha256 = "89e808d0d17419a004a9b1e6e91a64f45194fe10f6a496545fa5af5ddd5b0a8b"
+    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.22.0+0/CURL.v8.22.0.i686-w64-mingw32.tar.gz"
 [[CURL]]
 arch = "powerpc64le"
-git-tree-sha1 = "ccde7fa858117f311c2f176a4b50a3182166fffe"
+git-tree-sha1 = "8d13a1e9b5fe8ef482fc1c1eb7b5c5af19470bca"
 libc = "glibc"
 os = "linux"
 
     [[CURL.download]]
-    sha256 = "730616288f9ab6a15ad04f7df9c2f1b37ad5576c674c720a0eb70455ce21bc50"
-    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.21.0+0/CURL.v8.21.0.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "2baa05cb9a0ede9f4d639b6074e80bc3832bb1aecdba64699a5fceae3440d484"
+    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.22.0+0/CURL.v8.22.0.powerpc64le-linux-gnu.tar.gz"
 [[CURL]]
 arch = "riscv64"
-git-tree-sha1 = "640b8ff98cd05c67b2ef63b8f0fe312f3449c087"
+git-tree-sha1 = "3e11b5de5a47ab69abad354a17e42e4897187d45"
 libc = "glibc"
 os = "linux"
 
     [[CURL.download]]
-    sha256 = "808d8f33c5ccc1038973c33edcf4f1388c450a198c84a8315af0b92a83ef92d1"
-    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.21.0+0/CURL.v8.21.0.riscv64-linux-gnu.tar.gz"
+    sha256 = "161fb93293580912a92fdf793a4b51251a9be0434fd842ab28bb690ddd521105"
+    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.22.0+0/CURL.v8.22.0.riscv64-linux-gnu.tar.gz"
 [[CURL]]
 arch = "x86_64"
-git-tree-sha1 = "7c56e7889d202b6a15964ca8fcf3c6e29699ae9e"
+git-tree-sha1 = "b079dc6b53baa9d5717d83fb43c667de34fd2872"
 os = "macos"
 
     [[CURL.download]]
-    sha256 = "2dfd0cc73edf2c089a415bee478f9de45d7351eb719612165a13d039c3774a87"
-    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.21.0+0/CURL.v8.21.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "0a3843602c650c55a57a91bfe5158acfb1e8eadfc06f78f1c6f056c1d8202bd5"
+    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.22.0+0/CURL.v8.22.0.x86_64-apple-darwin.tar.gz"
 [[CURL]]
 arch = "x86_64"
-git-tree-sha1 = "f359efb8d260478070d78dc5e502db2a1da382c9"
+git-tree-sha1 = "b169772825a85f418fd81e834df51bdb296bdc11"
 libc = "glibc"
 os = "linux"
 
     [[CURL.download]]
-    sha256 = "d8f96d872a64bb278abb60a37a9167f591fad5af52c5ef322a96969c01366ab9"
-    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.21.0+0/CURL.v8.21.0.x86_64-linux-gnu.tar.gz"
+    sha256 = "e3b10ecbd705d514e2716a8fe0c57beb34d2f97fba2b987532161d28d93b5336"
+    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.22.0+0/CURL.v8.22.0.x86_64-linux-gnu.tar.gz"
 [[CURL]]
 arch = "x86_64"
-git-tree-sha1 = "0336b4549dd7bcd06a83e8f65d29a707d514a508"
+git-tree-sha1 = "dfea81657407a81e43b6edcbad997ce8ad4ebbac"
 libc = "glibc"
 os = "linux"
 sanitize = "memory"
 
     [[CURL.download]]
-    sha256 = "a05c543ca9ee2d3041d2d7603bcc38f7a1eada05ae1fbf17cf15e0746bf877ac"
-    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.21.0+0/CURL.v8.21.0.x86_64-linux-gnu-sanitize+memory.tar.gz"
+    sha256 = "90fcee189ebb18dfc5622de964bab068f66e9d92394aeaf05095b66a60c01eb0"
+    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.22.0+0/CURL.v8.22.0.x86_64-linux-gnu-sanitize+memory.tar.gz"
 [[CURL]]
 arch = "x86_64"
-git-tree-sha1 = "e6a1c5b28f2e2059ba246e3c650548cf6904ba60"
+git-tree-sha1 = "eee570416272385f806c2c6d8e3a51710e707b5b"
 libc = "musl"
 os = "linux"
 
     [[CURL.download]]
-    sha256 = "8b87b960f530f35c02f5013e187fe3f24d6163288fa1f1ee1fa770976ca5f470"
-    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.21.0+0/CURL.v8.21.0.x86_64-linux-musl.tar.gz"
+    sha256 = "57a43dc746a19bf6a0f629aa883dd562bc470c1033b3f3a43df5f3d782a4d5d4"
+    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.22.0+0/CURL.v8.22.0.x86_64-linux-musl.tar.gz"
 [[CURL]]
 arch = "x86_64"
-git-tree-sha1 = "28b08d0f4c8459e8546c5f72696809afbf5d9c7a"
+git-tree-sha1 = "83db7e320ada7103037fbb24d30031b011b077e1"
 os = "freebsd"
 
     [[CURL.download]]
-    sha256 = "1deb6f2dcf3f6a88172ed10469509a37ae6ae42cabf0d972b0f1e0967215d8c4"
-    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.21.0+0/CURL.v8.21.0.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "7e8978ecdee0445d91120ca6a843fadf5f5f234d1c8540c24cd8e53416ae11ec"
+    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.22.0+0/CURL.v8.22.0.x86_64-unknown-freebsd.tar.gz"
 [[CURL]]
 arch = "x86_64"
-git-tree-sha1 = "fad280df235f543fb41d3e2ed68dd4756270f3e4"
+git-tree-sha1 = "4b84819d0380035c3f225b95c1197c24ccacca6e"
 os = "windows"
 
     [[CURL.download]]
-    sha256 = "ae147a30218b7e191b5d1fdeb4d62b7a0f1a0a6ebde7c04e91a65ecb179a584c"
-    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.21.0+0/CURL.v8.21.0.x86_64-w64-mingw32.tar.gz"
+    sha256 = "19e4509d6c846cccdf370d5c2aebb01edcfbc1e950e155a3e75fde7bf61b1f92"
+    url = "https://github.com/JuliaBinaryWrappers/CURL_jll.jl/releases/download/CURL-v8.22.0+0/CURL.v8.22.0.x86_64-w64-mingw32.tar.gz"
